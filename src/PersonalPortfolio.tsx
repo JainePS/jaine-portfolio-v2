@@ -80,7 +80,7 @@ const experience = [
 const articles = [
   {
     title: 'I went to Carnival to party, but I came back with a State Machine',
-    description: 'How attending Carnival revealed critical architectural insights for Loopa — and why we built a state machine instead of rushing to launch.',
+    description: 'How attending Carnival revealed critical architectural insights for Loopa, and why we built a state machine instead of rushing to launch.',
     tag: 'Architecture',
     url: 'https://dev.to/jaineps/--2ell',
     date: 'Jun 2025',
@@ -108,7 +108,7 @@ const articles = [
   },
   {
     title: 'How the DOM and Virtual DOM Dance',
-    description: 'A guide to reactive programming in web development — how the Virtual DOM diffs changes and updates only what needs to change.',
+    description: 'A guide to reactive programming in web development: how the Virtual DOM diffs changes and updates only what needs to change.',
     tag: 'Web Dev',
     url: 'https://dev.to/jaineps/how-the-dom-and-virtual-dom-dance-a-guide-to-reactive-programming-in-web-development-2kb7',
     date: 'Nov 2023',
@@ -314,16 +314,16 @@ export default function PersonalPortfolio() {
             </div>
             <div className="about-text-col">
               <p className="about-text">
-                Brazilian Frontend Engineer based in Barcelona. Unconventional background — I hold a degree in <strong>Petroleum Engineering</strong>, and got into code by automating dashboards for simulation software at oil companies.
+                Brazilian Frontend Engineer based in Barcelona. I have an unconventional background: I hold a degree in <strong>Petroleum Engineering</strong> and got into code by automating dashboards for simulation software at oil companies.
               </p>
               <p className="about-text">
-                At <strong>Valari</strong> (B2B software factory) I built inventory platforms, hardware/scanner integrations, and real-time dashboards for recycled packaging lifecycle — across Angular, React, Next.js, and React Native.
+                At <strong>Valari</strong> (B2B software factory) I built inventory platforms, hardware/scanner integrations, and real-time dashboards for recycled packaging lifecycle across Angular, React, Next.js, and React Native.
               </p>
               <p className="about-text">
                 At <strong>Macadam</strong> I helped scale a product from <strong>2M → 10M users in one year</strong>. Led the React Native New Architecture migration with Feature Flags and Progressive Rollouts. Built an internal CMS that freed Marketing from engineering deploys entirely.
               </p>
               <p className="about-text">
-                Now building in public: <strong>Loopa Closet</strong> (clothing exchange) and an AI booking agent via Telegram — orchestrating LLMs and agentic flows.
+                Now building in public: <strong>Loopa Closet</strong> (clothing exchange) and an AI booking agent via Telegram, working with LLMs and agentic flows.
               </p>
             </div>
             <div className="about-stack">
