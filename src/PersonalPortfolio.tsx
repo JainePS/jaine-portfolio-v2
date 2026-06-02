@@ -53,6 +53,7 @@ const experience = [
     role: 'UI Engineer — React Native · Hybrid',
     period: 'May 2024 – Nov 2025',
     highlights: [
+      'Contributed to scaling the product from 2M to 10M users in under a year.',
       'Optimized user onboarding flows, directly increasing new user conversion rates.',
       'Built a custom web CMS with a MoEngage in-app preview tool for the marketing team.',
       'Key contributor to the React Native New Architecture migration (Fabric / TurboModules).',
@@ -154,7 +155,7 @@ export default function PersonalPortfolio() {
               </h1>
             </div>
             <div className="hero-cta-col">
-              <p className="hero-sub">5 years building web and mobile products with React, TypeScript, and React Native.</p>
+              <p className="hero-sub">6 years building web and mobile products with React, TypeScript, and React Native.</p>
               <div className="hero-actions">
                 <a href="#projects" className="btn-primary">See my work</a>
                 <a href="/resume.pdf" download className="btn-ghost">
@@ -168,7 +169,7 @@ export default function PersonalPortfolio() {
           </div>
           <div className="hero-bottom">
             <div className="hero-stat">
-              <span className="hero-stat-num">5+</span>
+              <span className="hero-stat-num">6+</span>
               <span className="hero-stat-label">Years exp.</span>
             </div>
             <div className="hero-stat">
@@ -180,7 +181,7 @@ export default function PersonalPortfolio() {
               <span className="hero-stat-label">Countries</span>
             </div>
             <div className="hero-stat">
-              <span className="hero-stat-num">PT · ES · EN</span>
+              <span className="hero-stat-num">EN · ES · PT</span>
               <span className="hero-stat-label">Languages</span>
             </div>
           </div>
